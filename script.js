@@ -35,18 +35,25 @@
         });
     });
 
+    const buttons = document.querySelectorAll("#filters button");
+    const projects = document.querySelectorAll(".project");
 
-    // document.querySelector('#tuxedo').addEventListener('mouseover', function(){
-    //     document.querySelector('#tuxedo').src = 'images/tuxedo2.PNG';
-    // });
+    buttons.forEach(button => {
+        button.addEventListener("click", () => {
 
-    // document.querySelector('#tuxedo').addEventListener('mouseout', function(){
-    //     document.querySelector('#tuxedo').src = 'images/tuxedo1.PNG';
-    // });
+            const filter = button.dataset.filter;
 
-    // document.querySelector('#footer-img').addEventListener('click', function(){
-    //     document.querySelector('#footer-img').src = 'images/footer-switch.png';
-    // });
+            projects.forEach(project => {
+
+                if (filter === "all" || project.dataset.category === filter) {
+                    project.style.display = "";
+                } else {
+                    project.style.display = "none";
+                }
+
+            });
+        });
+    });
 
     const dividers = document.querySelectorAll(".divider");
 

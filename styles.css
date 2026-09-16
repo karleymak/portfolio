@@ -722,8 +722,19 @@ h4 span {
       }
 
     #grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        /* gap: 5px; */
+        /* width: 90%; */
+        /* max-width: 1200px; */
+        /* margin: 0 auto; */
         text-align:center;
-        padding:40px;
+    }
+
+    #grid img {
+        width: 100%;
+        height: auto;
+        display: block;
     }
 
     .top-section {
