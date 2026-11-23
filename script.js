@@ -14,6 +14,14 @@
     const burger = document.querySelector(".burger");
     const overlay = document.querySelector(".nav-overlay");
     const closeBtn = document.querySelector(".close");
+    const img = document.querySelector('.spin-zoom');
+    const nameEl = document.getElementById('name');
+
+    img.addEventListener('click', () => {
+        img.classList.toggle('active');
+        nameEl.classList.toggle('active');
+    });
+
 
     burger.addEventListener("click", () => {
         overlay.classList.add("open");
@@ -64,7 +72,7 @@
     "#c1b67a"
     ];
 
-    const squareSize = 22;
+    const squareSize = 12;
 
     dividers.forEach((divider) => {
 
@@ -89,7 +97,7 @@
         duration: 0.7,
         ease: "power3.out",
         stagger: {
-        each: 0.025,
+        each: 0.01,
         from: "center"
         }
     });
